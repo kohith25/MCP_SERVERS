@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "terminal": {
+      "command": "C:\\Users\\Komal Kohith\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe",
+      "args": [
+        "C:\\Users\\Komal Kohith\\OneDrive\\Desktop\\MCP_Udemy\\mcp-v2-server-examples\\01_terminal_server\\servers\\terminal_server\\main.py"
+      ]
+    }
+  }
+}
